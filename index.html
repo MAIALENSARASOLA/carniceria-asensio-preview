@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="seo-title">Carnicería Asensio — Donostia / San Sebastián</title>
+<meta id="seo-desc" name="description" content="Carnicería tradicional en la Parte Vieja de Donostia. Txuleta, callos caseros, txistorra y hamburguesa artesana premiada. Pedidos por WhatsApp.">
+<meta property="og:title" content="Carnicería Asensio — Donostia / San Sebastián">
+<meta property="og:description" content="Carnicería tradicional en la Parte Vieja de Donostia. Pedidos por WhatsApp.">
+<meta property="og:type" content="business.business">
+<meta property="og:image" content="/img/hero-asensio.webp">
+<link rel="icon" href="/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json" id="ld-json"></script>
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header class="site-header">
+  <a href="#inicio" class="brand">
+    <span class="brand-eyebrow" data-i18n="brand.eyebrow">Harategia · Carnicería</span>
+    <span class="brand-name">ASENSIO</span>
+  </a>
+
+  <nav class="main-nav" id="mainNav">
+    <a href="#especialidades" data-i18n="nav.products">Productos</a>
+    <a href="#carniceria" data-i18n="nav.about">Nosotros</a>
+    <a href="#pedidos" data-i18n="nav.orders">Pedidos</a>
+    <a href="#resenas" data-i18n="nav.reviews">Reseñas</a>
+    <a href="#visitanos" data-i18n="nav.visit">Visítanos</a>
+  </nav>
+
+  <div class="header-actions">
+    <div class="lang-switch" role="group" aria-label="Idioma / Hizkuntza">
+      <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+      <span aria-hidden="true">|</span>
+      <button type="button" class="lang-btn" data-lang="eu" aria-pressed="false">EU</button>
+    </div>
+    <a class="btn btn-whatsapp header-wa" id="headerWhatsapp" href="#" target="_blank" rel="noopener">
+      <span data-i18n="header.whatsapp">WhatsApp</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero" id="inicio">
+  <img class="hero-photo" src="/img/hero-asensio.webp" alt="" loading="eager" width="2000" height="1300">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <p class="hero-badge" id="awardBadge" hidden>
+      <span data-i18n="award.badge">2.º Premio · Hamburguesa Artesana de Gipuzkoa · 2026</span>
+    </p>
+    <p class="hero-eyebrow" data-i18n="hero.eyebrow">En Donostia, desde siempre</p>
+    <h1 data-i18n="hero.title">Calidad tradicional,<br>sabor incomparable.</h1>
+    <p class="hero-sub" data-i18n="hero.sub">Carne seleccionada con cuidado y el trato cercano de la carnicería de siempre.</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-whatsapp" id="heroWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="hero.cta.order">Pedir por WhatsApp</a>
+      <a class="btn btn-outline" id="heroMap" href="#" target="_blank" rel="noopener" data-i18n="hero.cta.map">Cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= ESPECIALIDADES ======================= -->
+<section class="section specialties" id="especialidades">
+  <p class="section-eyebrow" data-i18n="specialties.eyebrow">Lo que trabajamos</p>
+  <h2 data-i18n="specialties.title">Producto seleccionado, pieza a pieza.</h2>
+
+  <div class="card-grid" id="specialtyCards"></div>
+</section>
+
+<!-- ======================= CONFÍAN EN NOSOTROS ======================= -->
+<section class="section suppliers" id="suppliersSection" hidden>
+  <p class="section-eyebrow" id="suppliersEyebrow">Confían en nosotros</p>
+  <h2 id="suppliersTitle">Proveedores de bares y restaurantes de la Parte Vieja.</h2>
+  <ul class="suppliers-list" id="suppliersList"></ul>
+</section>
+
+<!-- ======================= NUESTRA CARNICERÍA + GALERÍA ======================= -->
+<section class="section about" id="carniceria">
+  <div class="about-text">
+    <p class="section-eyebrow" data-i18n="about.eyebrow">Nuestro local</p>
+    <h2 data-i18n="about.title">Tradición y cercanía en la Parte Vieja.</h2>
+    <p data-i18n="about.body">Somos una carnicería de barrio en el corazón de Donostia. Te ayudamos a elegir el corte y la cantidad para cada ocasión.</p>
+  </div>
+
+  <div class="gallery" id="galleryGrid">
+    <!-- 6 fotos generadas por JS desde CONFIG.gallery -->
+  </div>
+</section>
+
+<!-- ======================= PEDIDO ======================= -->
+<section class="section order" id="pedidos">
+  <p class="section-eyebrow" data-i18n="order.eyebrow">Pedidos</p>
+  <h2 data-i18n="order.title">Haz tu encargo, te respondemos enseguida.</h2>
+  <p class="order-sub" data-i18n="order.sub">Rellena qué necesitas y preparamos el mensaje ya escrito — solo tienes que enviarlo por WhatsApp.</p>
+
+  <form id="orderForm" class="order-form" novalidate>
+    <div class="field">
+      <label for="f-name" data-i18n="form.name">Nombre y apellido</label>
+      <input type="text" id="f-name" name="name" required autocomplete="name">
+      <span class="field-error" data-error-for="f-name"></span>
+    </div>
+
+    <div class="field">
+      <label for="f-phone" data-i18n="form.phone">Teléfono</label>
+      <input type="tel" id="f-phone" name="phone" required autocomplete="tel" inputmode="tel" placeholder="600 11 22 33">
+      <span class="field-error" data-error-for="f-phone"></span>
+    </div>
+
+    <div class="field field-wide">
+      <label for="f-product" data-i18n="form.product">¿Qué necesitas?</label>
+      <input type="text" id="f-product" name="product" required placeholder="Ej: 2 txuletas y una txistorra">
+      <span class="field-error" data-error-for="f-product"></span>
+    </div>
+
+    <div class="field">
+      <label for="f-qty" data-i18n="form.qty">Cantidad o peso</label>
+      <input type="text" id="f-qty" name="qty" placeholder="Ej: 2 kg, 4 unidades...">
+    </div>
+
+    <div class="field">
+      <label for="f-cut" data-i18n="form.cut">Tipo de corte</label>
+      <select id="f-cut" name="cut">
+        <option value="" data-i18n="form.cut.none">Sin preferencia</option>
+        <option value="filetes" data-i18n="form.cut.slices">En filetes</option>
+        <option value="tacos" data-i18n="form.cut.cubes">En tacos</option>
+        <option value="entero" data-i18n="form.cut.whole">Entero</option>
+        <option value="picado" data-i18n="form.cut.minced">Picado</option>
+        <option value="otro" data-i18n="form.cut.other">Otro (indícalo en observaciones)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="f-date" data-i18n="form.date">¿Para cuándo?</label>
+      <input type="date" id="f-date" name="date" required>
+      <span class="field-error" data-error-for="f-date"></span>
+    </div>
+
+    <div class="field">
+      <label for="f-time" data-i18n="form.time">¿A qué hora?</label>
+      <input type="time" id="f-time" name="time" required>
+      <span class="field-error" data-error-for="f-time"></span>
+    </div>
+
+    <div class="field" id="deliveryField" hidden>
+      <label for="f-delivery" data-i18n="form.delivery">Recogida o envío</label>
+      <select id="f-delivery" name="delivery">
+        <option value="recogida" data-i18n="form.delivery.pickup">Recogida en tienda</option>
+        <option value="envio" data-i18n="form.delivery.ship">Envío a domicilio</option>
+      </select>
+    </div>
+
+    <div class="field field-wide" id="addressField" hidden>
+      <label for="f-address" data-i18n="form.address">Dirección de envío</label>
+      <input type="text" id="f-address" name="address">
+    </div>
+
+    <div class="field field-wide">
+      <label for="f-notes" data-i18n="form.notes">Observaciones (opcional)</label>
+      <textarea id="f-notes" name="notes" rows="2" placeholder="Alergias, preferencias de corte..."></textarea>
+    </div>
+
+    <div class="field field-wide field-checkbox">
+      <input type="checkbox" id="f-privacy" name="privacy" required>
+      <label for="f-privacy" data-i18n="form.privacy">He leído y acepto la <a href="/privacidad.html" target="_blank">política de privacidad</a>.</label>
+      <span class="field-error" data-error-for="f-privacy"></span>
+    </div>
+
+    <button type="submit" class="btn btn-whatsapp form-submit" data-i18n="form.submit">Enviar pedido por WhatsApp</button>
+    <p class="form-note" data-i18n="form.confirmNote">El pedido queda confirmado únicamente cuando Carnicería Asensio responda por WhatsApp.</p>
+  </form>
+</section>
+
+<!-- ======================= RESEÑAS ======================= -->
+<section class="section reviews" id="resenas">
+  <p class="section-eyebrow" data-i18n="reviews.eyebrow">Lo que dicen de nosotros</p>
+  <h2 data-i18n="reviews.title">¿Te ha gustado nuestro servicio?</h2>
+  <p class="reviews-sub" data-i18n="reviews.sub">Tu opinión nos ayuda a seguir creciendo.</p>
+
+  <div class="reviews-wrap">
+    <div class="reviews-list" id="reviewsList"></div>
+
+    <div class="review-cta">
+      <a class="btn btn-outline" id="googleReviewLink" href="#" target="_blank" rel="noopener" data-i18n="reviews.cta">Dejar una reseña en Google</a>
+      <img class="qr-code" src="/img/qr-resenas.webp" alt="" width="160" height="160" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ======================= VISÍTANOS ======================= -->
+<section class="section visit" id="visitanos">
+  <div class="visit-map">
+    <a id="visitMapLink" href="#" target="_blank" rel="noopener" class="map-placeholder" data-i18n="visit.mapCta">
+      Ver ubicación en el mapa →
+    </a>
+  </div>
+
+  <div class="visit-info">
+    <p class="section-eyebrow" data-i18n="visit.eyebrow">Visítanos</p>
+    <h2 id="visitAddress">Arrandegi Kalea, 4</h2>
+    <p id="visitAddress2">20003 Donostia / San Sebastián</p>
+
+    <dl class="visit-hours" id="visitHours"></dl>
+
+    <p class="visit-phone">
+      <a id="visitPhone" href="tel:+34695783839">695 78 38 39</a>
+    </p>
+
+    <div class="visit-cta">
+      <a class="btn btn-whatsapp" id="visitWhatsapp" href="#" target="_blank" rel="noopener" data-i18n="visit.cta.order">Pedir por WhatsApp</a>
+      <a class="btn btn-outline" id="visitCall" href="tel:+34695783839" data-i18n="visit.cta.call">Llamar</a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="site-footer">
+  <p class="footer-brand">ASENSIO HARATEGIA · CARNICERÍA ASENSIO</p>
+  <p class="footer-address">Arrandegi Kalea 4 · Donostia / San Sebastián</p>
+  <p class="footer-legal">
+    <a href="/aviso-legal.html" data-i18n="footer.legal">Aviso legal</a> ·
+    <a href="/privacidad.html" data-i18n="footer.privacy">Privacidad</a> ·
+    <a href="/cookies.html" data-i18n="footer.cookies">Cookies</a>
+  </p>
+</footer>
+
+<a class="floating-whatsapp" id="floatingWhatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true"><path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.4.7 4.63 1.9 6.5L4 29l7.66-1.85a11.9 11.9 0 0 0 4.36.82c6.62 0 12.02-5.4 12.02-12.02C28.04 8.4 22.64 3 16.02 3zm0 21.9c-1.53 0-3-.4-4.3-1.16l-.31-.18-4.55 1.1 1.13-4.44-.2-.32a9.85 9.85 0 0 1-1.5-5.28c0-5.46 4.45-9.9 9.9-9.9 5.46 0 9.9 4.44 9.9 9.9 0 5.45-4.44 9.9-9.9 9.9zm5.44-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.6-.92-2.2-.24-.57-.49-.5-.67-.5-.17 0-.37-.02-.57-.02s-.52.07-.8.37c-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.1 4.5.71.3 1.27.49 1.7.62.72.23 1.37.2 1.88.12.57-.08 1.76-.72 2.01-1.4.25-.7.25-1.3.17-1.4-.07-.12-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
