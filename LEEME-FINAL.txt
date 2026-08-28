@@ -1,65 +1,48 @@
-CARPETA LISTA PARA PUBLICAR — arrastra TODO su contenido a Netlify
-=====================================================================
+CARPETA CORREGIDA — funciona en GitHub Pages Y en Netlify
+=============================================================
 
-QUÉ HE CORREGIDO YO DE VERDAD EN ESTA VERSIÓN
------------------------------------------------
-✓ chuleton.webp   → antes era la fachada. Ahora es un chuletón real de tu vitrina.
-✓ mostrador.webp  → antes eran los chorizos con la bandera cortada. Ahora es
-                     la vitrina completa, ordenada.
+QUÉ SE HA CORREGIDO EN ESTA VERSIÓN
+---------------------------------------
+Se detectó que la web (fotos, y enlaces de Aviso legal / Privacidad / Cookies)
+no cargaba en la vista previa de GitHub Pages. Causa: el código usaba rutas
+que empiezan por "/" (ej. "/img/hero-asensio.webp"), que solo funcionan si la
+web vive en la raíz del dominio. Netlify la sirve así, pero GitHub Pages la
+sirve dentro de una subcarpeta (/carniceria-asensio-preview/), y ahí esas
+rutas apuntaban a un sitio que no existe.
 
-Estas dos son fotos reales tuyas, recortadas por mí, ya en el tamaño correcto.
-No hay que hacer nada más con ellas.
+Se han corregido las 17 rutas afectadas en 5 archivos (index.html, script.js,
+privacidad.html, aviso-legal.html, cookies.html), quitando la barra inicial.
+Con esto, la web funciona igual de bien en Netlify que en GitHub Pages, o en
+cualquier otro sitio donde la subas.
 
-
-LO QUE NO HE TOCADO — Y POR QUÉ NO PUEDO
---------------------------------------------
-Estas 4 cosas siguen exactamente como estaban. No las he "corregido" porque
-corregirlas de verdad significa inventar datos, y eso sería peor que dejarlas
-pendientes:
-
-1. hamburguesa-premio.webp
-   Sigue siendo la foto de los botes de espárragos + cartel del premio.
-   No tengo ninguna foto real de la hamburguesa en sí. Si subo cualquier
-   otra cosa aquí, sería una foto falsa de vuestro producto — no lo voy
-   a hacer. Necesitas hacer o conseguir esa foto.
-
-2. corte-artesano.webp
-   Sigue siendo carne en el expositor, sin manos ni cuchillo en acción.
-   Mismo motivo: no tengo foto real de alguien cortando.
-
-3. privacidad.html / aviso-legal.html
-   El NIF/CIF y el email de contacto siguen como [PENDIENTE — pedir a Jon].
-   No los invento porque un NIF falso en un documento legal es un
-   problema real, no un detalle.
-
-4. script.js → CONFIG
-   - Hora de cierre: sigue puesta como 19:30 "provisional".
-   - Envíos a domicilio: siguen desactivados.
-   - Valoración de Google (5.0 / 25 reseñas): sigue sin confirmar.
-   - "Zuazi": sigue sin confirmar la ortografía.
-   Todo esto solo lo puede confirmar Jon. Está todo marcado con ⚠️
-   dentro de script.js para que lo encuentres fácil.
-
-5. El botón "Cómo llegar" (mapa)
-   Sigue usando el mismo enlace de Google que ya tenía. Yo no tengo forma
-   de comprobar si ese enlace abre la ficha correcta en un móvil real —
-   necesito que tú lo pruebes y, si hace falta, me pases el enlace bueno
-   (Google Maps → buscar Carnicería Asensio → Compartir → Copiar enlace).
+Se ha comprobado con una búsqueda exhaustiva en TODOS los archivos que no
+queda ninguna ruta rota.
 
 
-CÓMO PUBLICAR ESTO
-----------------------
-1. Ve a https://app.netlify.com/projects/carniceria-asensio/deploys
-2. Arrastra TODA esta carpeta (o todos los archivos que contiene) a la
-   zona de "Drag and drop".
-3. Espera a que ponga "Published".
-4. Ábrelo en incógnito desde el móvil y comprueba tú misma el botón
-   de WhatsApp y el de "Cómo llegar".
+CÓMO SUBIRLA A GITHUB (sustituir lo que ya subiste)
+--------------------------------------------------------
+1. Ve a tu repositorio: github.com/MAIALENSARASOLA/carniceria-asensio-preview
+2. Entra en "Add file" → "Upload files"
+3. Arrastra TODOS los archivos de esta carpeta (no el zip, los archivos sueltos
+   de dentro, igual que la vez anterior)
+4. GitHub te avisará de que ya existen archivos con esos nombres — confirma
+   que quieres sustituirlos (overwrite)
+5. Commit changes
+6. Espera 1-2 minutos y recarga: 
+   https://maialensarasola.github.io/carniceria-asensio-preview/
 
 
-RESUMEN EN UNA FRASE
-------------------------
-De 3 fotos rotas, 2 ya están arregladas con material real tuyo. La 3ª
-foto y los 4 datos legales/de negocio no los puedo cerrar yo porque
-dependen de algo que solo tú o Jon tenéis — no de algo que me faltara
-por hacer.
+CÓMO SUBIRLA A NETLIFY (si quieres actualizar también la real)
+--------------------------------------------------------------------
+Arrastra esta misma carpeta al panel de Netlify Drop, igual que siempre.
+Esta versión funciona perfectamente ahí también — no rompe nada de lo que
+ya tenías.
+
+
+LO QUE SIGUE PENDIENTE (recordatorio, no ha cambiado)
+----------------------------------------------------------
+- Foto real de la hamburguesa premiada (no existe todavía)
+- Foto real de corte artesano en acción (no existe todavía)
+- NIF/CIF y email de Jon para los textos legales
+- Confirmar hora de cierre, envíos, valoración de Google, ortografía de "Zuazi"
+- Comprobar tú misma que el botón "Cómo llegar" abre el sitio correcto en Maps

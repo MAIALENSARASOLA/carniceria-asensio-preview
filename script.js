@@ -44,14 +44,14 @@ const CONFIG = {
   googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJfQW8xU2lUQ0RCTjMSNG3ar8",
 
   // Rutas de imágenes — sustituir por las fotos reales (ver lista al final)
-  hero: "/img/hero-asensio.webp",
+  hero: "img/hero-asensio.webp",
   gallery: [
-    { src: "/img/fachada.webp", alt: { es: "Fachada de Carnicería Asensio en Arrandegi Kalea", eu: "Asensio Harategiaren fatxada, Arrandegi Kalean" } },
-    { src: "/img/mostrador.webp", alt: { es: "Mostrador de la carnicería", eu: "Harategiaren mostradorea" } },
-    { src: "/img/corte-artesano.webp", alt: { es: "Corte artesano de la carne", eu: "Haragiaren ebaketa artisaua" } },
-    { src: "/img/chuleton.webp", alt: { es: "Chuletón de Carnicería Asensio", eu: "Asensio Harategiaren txuletoia" } },
-    { src: "/img/hamburguesa-premio.webp", alt: { es: "Hamburguesa artesana premiada", eu: "Hanburgesa artisau saritua" } },
-    { src: "/img/txistorra.webp", alt: { es: "Txistorra artesana", eu: "Txistorra artisaua" } }
+    { src: "img/fachada.webp", alt: { es: "Fachada de Carnicería Asensio en Arrandegi Kalea", eu: "Asensio Harategiaren fatxada, Arrandegi Kalean" } },
+    { src: "img/mostrador.webp", alt: { es: "Mostrador de la carnicería", eu: "Harategiaren mostradorea" } },
+    { src: "img/corte-artesano.webp", alt: { es: "Corte artesano de la carne", eu: "Haragiaren ebaketa artisaua" } },
+    { src: "img/chuleton.webp", alt: { es: "Chuletón de Carnicería Asensio", eu: "Asensio Harategiaren txuletoia" } },
+    { src: "img/hamburguesa-premio.webp", alt: { es: "Hamburguesa artesana premiada", eu: "Hanburgesa artisau saritua" } },
+    { src: "img/txistorra.webp", alt: { es: "Txistorra artesana", eu: "Txistorra artisaua" } }
   ],
 
   // Bares/restaurantes que compran a Jon — CONFIRMADO por Jon, le gusta la idea (25/08)
@@ -116,7 +116,7 @@ const I18N = {
     "form.date": "¿Para cuándo?", "form.time": "¿A qué hora?",
     "form.delivery": "Recogida o envío", "form.delivery.pickup": "Recogida en tienda", "form.delivery.ship": "Envío a domicilio",
     "form.address": "Dirección de envío", "form.notes": "Observaciones (opcional)",
-    "form.privacy": 'He leído y acepto la <a href="/privacidad.html" target="_blank">política de privacidad</a>.',
+    "form.privacy": 'He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>.',
     "form.submit": "Enviar pedido por WhatsApp",
     "form.confirmNote": "El pedido queda confirmado únicamente cuando Carnicería Asensio responda por WhatsApp.",
     "form.error.required": "Este campo es obligatorio.",
@@ -155,7 +155,7 @@ const I18N = {
     "form.date": "Noiz?", "form.time": "Zer ordutan?",
     "form.delivery": "Dendan jaso ala etxera bidali?", "form.delivery.pickup": "Dendan jaso", "form.delivery.ship": "Etxera bidali",
     "form.address": "Bidalketa helbidea", "form.notes": "Oharrak (aukerakoa)",
-    "form.privacy": 'Irakurri eta onartzen dut <a href="/privacidad.html" target="_blank">pribatutasun politika</a>.',
+    "form.privacy": 'Irakurri eta onartzen dut <a href="privacidad.html" target="_blank">pribatutasun politika</a>.',
     "form.submit": "Eskaera bidali WhatsApp bidez",
     "form.confirmNote": "Eskaera ez da baieztatutzat joko Asensio Harategiaren erantzuna jaso arte.",
     "form.error.required": "Eremu hau beharrezkoa da.",
